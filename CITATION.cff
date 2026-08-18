@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the DS-MRNav paper. Replace the temporary author entry below with the final paper author list before release."
+title: "DS-MRNav"
+type: software
+version: 1.0.0
+authors:
+  - name: "henryliu"
+    email: "henryliu@mail.nankai.edu.cn"
+license: MIT
+preferred-citation:
+  type: article
+  title: "DS-MRNav: Distributed Multi-Robot Navigation with Static Obstacles via a Decoupled-State Dual-Stream Framework"
+  authors:
+    - name: "henryliu"
+      email: "henryliu@mail.nankai.edu.cn"
+  journal: "IEEE Robotics and Automation Letters"
+  year: 2026

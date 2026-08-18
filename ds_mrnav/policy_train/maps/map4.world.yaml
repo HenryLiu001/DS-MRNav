@@ -1,0 +1,6 @@
+
+world:
+    world_height: 10.0
+    world_width: 10.0
+    xy_resolution: 0.05
+    world_map: "map4.png"

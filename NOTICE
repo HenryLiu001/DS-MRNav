@@ -1,0 +1,14 @@
+DS-MRNav
+Copyright (c) 2026 henryliu <henryliu@mail.nankai.edu.cn>
+
+DS-MRNav is derived from rl_rvo_nav by Ruihua Han and contributors:
+https://github.com/hanruihua/rl_rvo_nav
+
+This repository also includes a modified version of intelligent-robot-simulator
+by Ruihua Han and contributors:
+https://github.com/hanruihua/intelligent-robot-simulator
+
+Both upstream projects are distributed under the MIT License. Their copyright
+and license notices are retained in this repository. DS-MRNav adds the
+paper-specific dual-stream policy, static-obstacle processing, training and
+evaluation code, simulator changes, pretrained models, and documentation.
