@@ -89,7 +89,7 @@ python ds_mrnav/policy_train/train_risk_encoder.py \
 python ds_mrnav/policy_train/train.py
 ```
 
-发布策略使用 `orca_hp` 动态观测和冻结的 Risk Encoder。阶段切换时加载上一阶段的策略 checkpoint。训练快照保存到 `ds_mrnav/policy_train/model_save/`，该目录不会纳入 Git。
+发布策略使用 `orca_hp` 动态观测和冻结的 Risk Encoder。阶段切换时加载上一阶段的策略 checkpoint。训练快照保存到 `ds_mrnav/policy_train/model_save/`。
 
 ## 引用
 
