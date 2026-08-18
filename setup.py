@@ -20,7 +20,7 @@ setup(
         'gym==0.20.0',
         'mpi4py',
     ],
-    description='Official implementation of DS-MRNav',
+    description='Implementation of DS-MRNav',
     author='henryliu',
     author_email='henryliu@mail.nankai.edu.cn',
     license='MIT',
